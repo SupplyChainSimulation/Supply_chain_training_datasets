@@ -23,7 +23,7 @@ datasets/
 - **Supplier selection policies** for retailers (e.g. `SelectAvailable`) with static or dynamic modes.
 - **Simulation driver** — `simulate_sc_net(scnet, sim_time=...)` runs the network forward in time and records per-node and network-level statistics (inventory carry cost, spend cost, transportation cost, revenue, profit, fulfillment, shortage, etc.).
 
-The library underpins all data in this repository: every sample is a *simulated* two-echelon network whose ground-truth performance metrics come from running SupplyNetPy for `simlen = 4000` time units.
+The library underpins all data in this repository: every sample is a *simulated* two-echelon network whose ground-truth performance metrics come from running the simulation for `simlen = 4000` time units.
 
 ## Datasets
 
