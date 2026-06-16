@@ -11,6 +11,10 @@ print(len(dataset), dataset[0])
 
 ## Graph Schema (per sample)
 
+<img src="img/scn_ex.png" alt="Example two-echelon supply chain network in the dataset" width="70%">
+
+*An example network. A single supplier `S` (infinite inventory) feeds the distributors `D1`–`D3`, which feed the retailers `R1`–`R5`, which in turn serve deterministic per-retailer demand `d`. The annotations map directly onto the schema below: node features `x` (e.g. `D3`'s capacity/order-up-to `S`, reorder point `s`, sell price, holding cost, demand), edge features `edge_attr` (e.g. edge `D1 → R1`'s lead time and transport cost), and per-node targets `y` (`R5`'s carry/spend/transport cost, revenue, profit).*
+
 | Field | Shape | Description |
 |---|---|---|
 | `x` | `(num_nodes, 5)` | Node features: `[S, s, inventory_holding_cost, demand_per_day, sell_price]` |
